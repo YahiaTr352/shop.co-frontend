@@ -1,0 +1,59 @@
+.tutorial-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 50px 20px;
+  background: #fdfdfd;
+  color: #333;
+}
+
+.tutorial-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.tutorial-header h1 {
+  font-size: 3rem;
+  color: #333;
+}
+
+.tutorial-header p {
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.tutorial-section {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.tutorial-article {
+  padding: 30px;
+  background: #ffffff;
+  border-left: 6px solid #333;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  border-radius: 8px;
+}
+
+.tutorial-article h2 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.tutorial-article p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #444;
+}
+
+.tutorial-article ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.tutorial-article ul li {
+  list-style: disc;
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 6px;
+}

@@ -1,0 +1,226 @@
+  .heroSection-image {
+    background-position: center top;
+    background-size: contain;
+    width: 100%;
+    height: 100%;
+  }
+
+
+  .heroSection-text {
+    position: absolute;
+    top: 30%;
+    left: 10%;
+  }
+
+  .heroSection-heading {
+    margin-bottom: 5px;
+  }
+
+  .heroSection-heading h2 {
+    font-size: 34px;
+  }
+
+  .heroSection-paragraph {
+    font-size: 14px;
+    color: #272727;
+  }
+
+  .heroSection-button {
+    padding: 10px 30px;
+    border: none;
+    background-color: black;
+    color: #fff;
+    border-radius: 5px;
+    margin-top: 25px;
+    cursor: pointer;
+  }
+
+  .heroSection-stats {
+    display: flex;
+    margin-top: 50px;
+    gap: 20px;
+  }
+
+  .heroSection-stats div {
+    border-right: 1px solid gray;
+    padding-right: 6px;
+  }
+
+  .heroSection-stats div:last-child {
+    border-right: none;
+  }
+
+  .heroSection-stats h2 {
+    margin: 0;
+  }
+
+  .heroSection-stats p {
+    color: #272727;
+    margin: 0;
+  }
+
+  .heroSection-button:hover {
+    background-color: transparent;
+    color: black;
+    border: 1px solid gray;
+  }
+
+
+  @media (min-width : 1101px) and (max-width : 1190px) {
+    /* .heroSection-text{
+        top: 160px;
+    } */
+
+    .heroSection-heading h2 {
+      font-size: 30px;
+    }
+
+    .heroSection-paragraph {
+      font-size: 12px;
+    }
+
+    .heroSection-stats h2 {
+      font-size: 20px;
+    }
+
+    .heroSection-stats p {
+      font-size: 15px;
+    }
+  }
+
+
+  @media (min-width : 1020px) and (max-width : 1100px) {
+
+    /* .heroSection-text{
+      top: 120px ;
+      left: 100px;
+    } */
+
+    .heroSection-heading h2 {
+      font-size: 30px;
+    }
+
+    .heroSection-paragraph {
+      font-size: 12px;
+    }
+
+    .heroSection-stats h2 {
+      font-size: 20px;
+    }
+
+    .heroSection-stats p {
+      font-size: 15px;
+    }
+  }
+
+  @media (min-width : 769px)and (max-width : 1019px) {
+    .heroSection-image-container {
+      height: 500px;
+    }
+
+    /* .heroSection-text {
+        top: 100px;
+        left: 20px;
+    } */
+
+    .heroSection-heading h2 {
+      font-size: 30px;
+    }
+
+    .heroSection-paragraph {
+      font-size: 12px;
+    }
+
+    .heroSection-stats h2 {
+      font-size: 20px;
+    }
+
+    .heroSection-stats p {
+      font-size: 15px;
+    }
+
+    .heroSection-stats {
+      display: none;
+    }
+  }
+
+  @media (min-width : 550px)and (max-width : 768px) {
+
+    .heroSection-image-container {
+      height: 500px;
+    }
+
+    /* 
+    .heroSection-text {
+        top: 180px;
+        left: 40px;
+    } */
+
+    .heroSection-heading h2 {
+      font-size: 26px;
+    }
+
+    .heroSection-paragraph {
+      font-size: 10px;
+    }
+
+    .heroSection-stats h2 {
+      font-size: 20px;
+    }
+
+    .heroSection-stats p {
+      font-size: 15px;
+    }
+
+    .heroSection-stats {
+      display: none;
+    }
+
+  }
+
+  @media (max-width : 650px) {
+    .heroSection-image {
+      content: url('../../../../assets/images/heroSection-mobilei.png');
+    }
+
+    .heroSection-paragraph {
+      width: 200px;
+    }
+  }
+
+
+  @media (max-width : 549px) {
+    .heroSection-image-container {
+      height: 500px;
+    }
+
+    /* .heroSection-text {
+        top: 180px;
+        left: 40px;
+    } */
+
+    .heroSection-heading h2 {
+      font-size: 22px;
+    }
+
+    .heroSection-paragraph {
+      font-size: 10px;
+      width: 150px;
+    }
+
+    .heroSection-stats h2 {
+      font-size: 20px;
+    }
+
+    .heroSection-stats p {
+      font-size: 15px;
+    }
+
+    .heroSection-text {
+      left: 8%;
+    }
+
+    .heroSection-stats {
+      display: none;
+    }
+  }

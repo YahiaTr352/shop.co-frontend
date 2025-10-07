@@ -1,0 +1,53 @@
+.viewByType-container {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f2f0f1;
+  }
+  
+  .viewByType-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 10px;
+  }
+  
+  .viewByType-row {
+    display: flex;
+    margin-top: 20px;
+  }
+  
+  .viewByType-image {
+    width: 500px;
+    height: 200px;
+    cursor: pointer;
+  }
+  
+
+  @media (min-width : 769px) and (max-width : 1024px){
+    .viewByType-image {
+        width: 400px;
+      }
+  }
+
+  @media (min-width : 560px) and (max-width : 768px){
+    .viewByType-image {
+        width: 250px;
+      }
+
+      .viewByType-row {
+        gap: 20px;
+      }
+  }
+
+
+  @media (max-width : 560px){
+    .viewByType-image {
+        width: 250px;
+      }
+
+      .viewByType-row {
+        flex-direction: column;
+        gap: 10px;
+      }
+  }

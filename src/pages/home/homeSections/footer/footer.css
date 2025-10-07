@@ -1,0 +1,262 @@
+.footer-container {
+    position: relative;
+  }
+  
+  .footer-top {
+    display: flex;
+    justify-content: center;
+  }
+  
+  .footer-content {
+    background-color: black;
+    border-radius: 25px;
+    padding: 40px;
+    width: 1200px;
+    position: absolute;
+    top: 5px;
+  }
+  
+  .footer-top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .footer-title {
+    color: white;
+    font-size: 26px;
+    font-weight: 900;
+  }
+  
+  .footer-input-container {
+    display: flex;
+    background-color: white;
+    padding: 10px 30px;
+    border-radius: 20px;
+    align-items: center;
+  }
+  
+  .footer-input-icon {
+    color: rgb(31, 31, 31);
+  }
+  
+  .footer-input-text {
+    color: rgb(31, 31, 31);
+    margin-left: 5px;
+  }
+  
+  .footer-subscribe {
+    color: rgb(31, 31, 31);
+    background-color: white;
+    margin-top: 10px;
+    padding: 10px 42px;
+    border-radius: 20px;
+  }
+  
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    padding: 60px;
+    margin: 130px 0 0 0;
+    background-color: #f2f0f1;
+  }
+  
+  .footer-section {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  
+  .footer-section-title {
+    font-size: 27px;
+    font-weight: 900;
+  }
+  
+  .footer-description {
+    color: rgb(71, 71, 71);
+    font-size: 15px;
+  }
+  
+  .footer-social-icons {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+  }
+  
+  .footer-icon {
+    border: 1px solid gray;
+    background-color: white;
+    padding: 5px;
+    border-radius: 15px;
+    cursor: pointer;
+  }
+
+  .footer-link-icon {
+        color: black;
+    text-decoration: none;
+  }
+  
+  .footer-column-title {
+    margin-bottom: 45px;
+    letter-spacing: 2px;
+  }
+  
+  .footer-column-item {
+    display: block;
+    text-decoration: none;
+    color: rgb(71, 71, 71);
+    font-size: 15px;
+    margin-bottom: 15px;
+  }
+
+  .footer-input-container , .footer-subscribe {
+    cursor: pointer;
+  }
+  
+  @media (min-width : 1024px) and (max-width : 1300px){
+    .footer-content{
+        width: 900px;
+    }
+  }
+
+  @media (min-width : 769px) and (max-width : 1024px){
+    .footer-content{
+        width: 80%;
+    }
+
+    .footer-column-item {
+        font-size: 12px;
+    }
+
+    .footer-column-title{
+        letter-spacing: 1px;
+        margin-right: 15px;
+    }
+  }
+
+  @media (min-width : 769px) and (max-width : 885px){
+    .footer-bottom {
+      margin: 180px 0 0 0;
+    }
+  }
+
+  @media (min-width : 480px) and (max-width : 769px){
+    .footer-content{
+        width: 80%;
+        padding: 25px;
+    }
+    .footer-top-row {
+        gap: 5px;
+    }
+
+    .footer-title{
+        font-size: 14px;
+    }
+
+    .footer-input-container{
+        padding: 8px 20px;
+    }
+
+    .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 30px 20px;
+    margin: 120px 0 0 0;
+  }
+
+  .footer-section,
+  .footer-bottom > div {
+    width: 100%;
+  }
+
+  .footer-column-title {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  .footer-column-item {
+    font-size: 12px;
+    margin-bottom: 10px;
+  }
+
+  .footer-section-title {
+    font-size: 18px;
+  }
+
+  .footer-description {
+    font-size: 13px;
+  }
+
+  .footer-social-icons {
+    gap: 10px;
+  }
+  }
+
+  @media  (max-width : 630px){
+    .footer-bottom {
+        margin: 150px 0 0 0;
+    }
+  }
+
+  @media (max-width : 479px){
+    .footer-content{
+        width: 300px;
+        padding: 20px;
+    }
+    .footer-top-row {
+        gap: 1px;
+    }
+
+    .footer-title{
+        font-size: 13px;
+    }
+
+    .footer-input-container{
+        padding: 8px 15px;
+    }
+    
+    .footer-input-text{
+        font-size: 12px;
+    }
+
+    .footer-subscribe{
+        font-size: 12px;
+    }
+
+    .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 30px 20px;
+    margin: 130px 0 0 0;
+  }
+
+  .footer-section,
+  .footer-bottom > div {
+    width: 100%;
+  }
+
+  .footer-column-title {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  .footer-column-item {
+    font-size: 12px;
+    margin-bottom: 10px;
+  }
+
+  .footer-section-title {
+    font-size: 18px;
+  }
+
+  .footer-description {
+    font-size: 13px;
+  }
+
+  .footer-social-icons {
+    gap: 10px;
+  }
+  }

@@ -1,0 +1,26 @@
+.products-container{
+  display: flex;
+  align-items: flex-start;
+  display: flex;
+  gap: 50px;
+  position: relative;
+  margin-left: 2%;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.products-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  gap: 20px;
+}
+
+
+
+@media (min-width : 400px) and (max-width : 600px){
+      .products-container{
+             gap: 0;
+        }
+}

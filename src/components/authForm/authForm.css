@@ -1,0 +1,179 @@
+/* ------------------- General Layout ------------------- */
+.authForm-card {
+  min-height: 90vh;
+  background-color: #f9f9f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* ------------------- Form Styling ------------------- */
+.authForm-form {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 400px;
+  padding: 40px 30px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.05);
+}
+
+.authForm-title {
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+/* ------------------- Input Fields ------------------- */
+.authForm-div-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.authForm-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 6px;
+}
+
+.authForm-input {
+  padding: 12px 14px;
+  font-size: 14px;
+  border: 1px solid #d1d1d1;
+  border-radius: 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.authForm-input:focus {
+  border-color: #111;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.05);
+}
+
+.authForm-input.error {
+  border-color: #e53935;
+  background-color: #fff4f4;
+}
+
+.authForm-error {
+  font-size: 12px;
+  color: #e53935;
+  margin-top: -10px;
+  margin-bottom: 5px;
+}
+
+/* ------------------- Password Toggle ------------------- */
+.authForm-div-password {
+  position: relative;
+}
+
+.authForm-div-password .authForm-input {
+  padding-right: 40px; 
+}
+
+
+.authForm-showButton {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: #888;
+}
+
+/* ------------------- Button ------------------- */
+.authForm-div-button {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.authForm-button {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 12px;
+  background-color: #000;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.authForm-button:hover {
+  background-color: #111;
+}
+
+
+.loading-spinner {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 3px solid transparent;
+    border-top-color: white;
+    animation: spin 1s linear infinite;
+}
+
+
+/* ------------------- Link Text ------------------- */
+.authForm-paragraph-bottom {
+  font-size: 13px;
+  text-align: center;
+  margin-top: 25px;
+}
+
+.authForm-paragraph-bottom a {
+  color: #000;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.authForm-paragraph-bottom a:hover {
+  text-decoration: underline;
+}
+
+/* ------------------- Header ------------------- */
+.authForm-header-div {
+  padding: 20px;
+  background-color: #000;
+}
+
+.authForm-header-div h2 {
+  color: #fff;
+  font-size: 22px;
+  margin: 0;
+  font-weight: bold;
+}
+
+/* ------------------- Spinner Animation ------------------- */
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* ------------------- Responsive ------------------- */
+@media (max-width: 480px) {
+  .authForm-form {
+    padding: 30px 20px;
+  }
+
+  .authForm-title {
+    font-size: 20px;
+  }
+
+  .authForm-button {
+    font-size: 14px;
+  }
+}

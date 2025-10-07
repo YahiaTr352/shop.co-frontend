@@ -1,0 +1,55 @@
+.review-section {
+    margin-top: 30px;
+}
+
+.review-div {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.review-title {
+    font-size: 1.5rem;
+}
+
+.reviews-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.loader-container,
+.no-reviews {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 30px 0;
+}
+
+.no-reviews-paragraph {
+    font-size: 1.2rem;
+}
+
+.lottie-animation-loading {
+    width: 400px;
+    height: 400px;
+}
+
+.lottie-animation {
+    width: 300px;
+    height: 300px;
+}
+
+@media (max-width : 400px) {
+
+    .lottie-animation-loading {
+        width: 300px;
+        height: 300px;
+    }
+
+    .lottie-animation {
+        width: 250px;
+        height: 250px;
+    }
+}

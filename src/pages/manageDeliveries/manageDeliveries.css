@@ -1,0 +1,83 @@
+.manage-deliveries-container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 20px;
+  font-family: "Segoe UI", sans-serif;
+  color: #333;
+}
+
+.manage-deliveries-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.manage-deliveries-header h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.manage-deliveries-header p {
+  color: #666;
+  font-size: 1rem;
+}
+
+/* Timeline Styling */
+.manage-deliveries {
+  position: relative;
+  margin: 0 auto;
+  padding: 10px 0;
+  display: grid;
+  gap: 30px;
+}
+
+.manage-deliveries-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  background: #fff;
+  padding: 20px;
+  border-left: 5px solid #808080;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+  transition: transform 0.2s ease;
+}
+
+.manage-deliveries-item:hover {
+  transform: translateY(-4px);
+}
+
+.manage-deliveries-icon {
+  font-size: 1.5rem;
+  color: #808080;
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+
+.manage-deliveries-content h3 {
+  margin: 0 0 5px;
+  font-size: 1.1rem;
+}
+
+.manage-deliveries-content p {
+  margin: 0;
+  color: #555;
+  font-size: 1rem;
+}
+
+/* @media (max-width: 600px) {
+  .timeline-item {
+    flex-direction: column;
+    border-left: none;
+    border-top: 4px solid #5e60ce;
+  }
+
+  .timeline-icon {
+    margin-bottom: 10px;
+  }
+} */
+
+@media (max-width : 769px) {
+  .manage-deliveries-item:hover {
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,47 @@
+.productList-title {
+  margin: 20px 0 30px 70px;
+}
+
+.productList-list {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 20px;
+  margin: 20px auto;
+  max-width: 1200px;
+}
+
+.productList-lottie-wrapper {
+  height: 56vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.productList-lottie , .productList-lottie-notFound {
+  /* width: 250px; */
+  /* max-width: 80vw; */
+  /* height: 300px; */
+  margin-bottom: 20px;
+}
+
+.productList-lottie-notFound {
+  height: 200px;
+}
+
+.productList-no-products {
+  font-size: 18px;
+  color: #333;
+  text-align: center;
+  padding: 10px;
+}
+
+
+@media (max-width : 1272px) {
+  .productList-list {
+    justify-content: center;
+  }
+}

@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Main -->
+  <url>
+    <loc>https://shop-co-roan.vercel.app/</loc>
+
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Product Collections -->
+  <url>
+    <loc>https://shop-co-roan.vercel.app/view-all-topSelling</loc>
+
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://shop-co-roan.vercel.app/view-all-newArrivals</loc>
+
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://shop-co-roan.vercel.app/view-all-trending</loc>
+
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://shop-co-roan.vercel.app/view-all-onSale</loc>
+
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://shop-co-roan.vercel.app/brands</loc>
+
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://shop-co-roan.vercel.app/brands-products</loc>
+
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product Details (Dynamic) -->
+  <url>
+    <loc>https://shop-co-roan.vercel.app/product-details/</loc>
+
+    <priority>0.8</priority>
+  </url>
+
+  <!-- User -->
+  <url>
+    <loc>https://shop-co-roan.vercel.app/profile</loc>
+
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://shop-co-roan.vercel.app/search</loc>
+
+    <priority>0.8</priority>
+  </url>
+
+  <!-- FAQ -->
+  <url>
+    <loc>https://shop-co-roan.vercel.app/FAQ/Account</loc>
+
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://shop-co-roan.vercel.app/FAQ/manage-deliveries</loc>
+
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://shop-co-roan.vercel.app/FAQ/orders</loc>
+
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://shop-co-roan.vercel.app/FAQ/payment</loc>
+
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Help / Support -->
+  <url>
+    <loc>https://shop-co-roan.vercel.app/help/customers-support</loc>
+
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://shop-co-roan.vercel.app/help/delivery-details</loc>
+
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://shop-co-roan.vercel.app/help/terms-conditions</loc>
+
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://shop-co-roan.vercel.app/help/privacy-policy</loc>
+
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Resources -->
+  <url>
+    <loc>https://shop-co-roan.vercel.app/resources/ebooks</loc>
+
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://shop-co-roan.vercel.app/resources/development-tutorial</loc>
+
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://shop-co-roan.vercel.app/resources/how-to-blog</loc>
+
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://shop-co-roan.vercel.app/resources/youtube-play-list</loc>
+
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Company -->
+  <url>
+    <loc>https://shop-co-roan.vercel.app/company/about-us</loc>
+
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://shop-co-roan.vercel.app/company/openRoles</loc>
+
+    <priority>0.5</priority>
+  </url>
+
+  <url>
+    <loc>https://shop-co-roan.vercel.app/company/works</loc>
+
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://shop-co-roan.vercel.app/company/career</loc>
+
+    <priority>0.4</priority>
+  </url>
+
+</urlset>

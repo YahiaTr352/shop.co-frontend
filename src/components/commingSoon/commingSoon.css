@@ -1,0 +1,13 @@
+.comingSoon-container {
+    display: flex;
+    height: 80vh;
+    justify-content: center;
+    align-items: center;
+    /* height: 100vh; */
+    background-color: #ffffff;
+}
+
+.comingSoon-lottie-animation {
+    width: 400px;
+    height: 400px;
+}

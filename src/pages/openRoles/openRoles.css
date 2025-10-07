@@ -1,0 +1,69 @@
+.open-roles-container {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+
+.open-roles-title {
+    font-size: 2.6rem;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.open-roles-description {
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+    color: #666;
+}
+
+.career-job-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.career-job-card {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.career-job-card h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.career-job-card p {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.career-apply-btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 14px;
+    background-color: #333;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 0.9rem;
+}
+
+.career-apply-btn:hover {
+    background-color: #3b3b3b;
+}
+
+@media (max-width : 769px) {
+    .career-apply-btn:hover {
+        background-color: #333;
+    }
+
+    .career-apply-btn:focus {
+        background-color:  #3b3b3b;
+    }
+}

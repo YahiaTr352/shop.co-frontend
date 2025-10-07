@@ -1,0 +1,82 @@
+/* ------------------- General Layout ------------------- */
+.profile-card {
+  min-height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* ------------------- Form Styling ------------------- */
+.profile-form {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 400px;
+  padding: 40px 30px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.05);
+}
+
+.profile-title {
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+/* ------------------- Input Fields ------------------- */
+.profile-div-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.profile-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 6px;
+}
+
+.profile-input {
+  padding: 12px 14px;
+  font-size: 14px;
+  border: 1px solid #d1d1d1;
+  border-radius: 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+
+/* ------------------- Password Toggle ------------------- */
+.profile-div-password {
+  position: relative;
+}
+
+.profile-div-password .profile-input {
+  padding-right: 40px; 
+}
+
+.profile-showButton {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: #888;
+}
+
+/* ------------------- Responsive ------------------- */
+@media (max-width: 480px) {
+  .profile-form {
+    padding: 30px 20px;
+  }
+
+  .profile-title {
+    font-size: 20px;
+  }
+}

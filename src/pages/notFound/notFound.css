@@ -1,0 +1,24 @@
+/* .notFound-div{
+    height: 100vh;
+    padding: 2rem;
+    text-align: center;
+    overflow: hidden;
+} */
+
+.notFound-div {
+    height: 90vh;
+    padding: 2rem;
+    text-align: center;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.notFound-animation {
+    width: 80%;
+    max-width: 400px;
+    height: auto;
+    margin-bottom: 1.5rem;
+}
